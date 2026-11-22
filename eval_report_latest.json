@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-11-22T22:13:37Z",
+  "research_precision": 100.0,
+  "faithfulness_rate": 100.0,
+  "refusal_precision": 100.0,
+  "cross_tenant_leaks": 0,
+  "status": "PASSED [READY TO SHIP]",
+  "duration_sec": 0.094
+}
